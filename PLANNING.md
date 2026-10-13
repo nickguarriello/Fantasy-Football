@@ -4,6 +4,57 @@ Running build log — update every session. Newest entry on top.
 
 ---
 
+## 2026-10-07 — Weeks 4–5 in-season Q&A (no code changes — read-only session)
+
+Ad hoc live ESPN pulls (`get_league()`, `recent_activity`, `free_agents`, `box_scores`) + web
+research. Record 2-2 after Week 4 win (133.6–83.4); Week 5 opp The Jess Express. Moves the user
+executed from this session's recs: Ridley → Ollie Gordon II (9/30, after Achane's season-ending ACL),
+Mitchell → Jaguars D/ST (10/7; Steelers D/ST kept as bench rotation option). Kyren Williams ⇄ George
+Pickens trade (Ol' Dirty Bastard / Sal's Walter Harolds) was upheld and executed 9/30.
+
+**Process rule saved (memory `feedback-waiver-analysis-method`):** rank waiver/start/trade targets by
+expert analysis (NBC, Yahoo, FantasyPros, RotoWire, 4for4, etc.), then cross-check availability in
+the league — never by ESPN `percent_owned`/`percent_started`. Reddit isn't retrievable via search;
+RotoBaller is paywalled (fetches return nav only).
+
+**API gotchas found:** `espn_api` `transactions()` crashes (`KeyError: 'status'`) on TRADE_ACCEPT;
+raw `mTransactions2` returns trade accept/veto records with empty `items` (no player names) — the
+trade's players only appear in `recent_activity()` as TRADE_SENT/TRADE_RECEIVED after it executes.
+D/ST `injuryStatus` is a list (`[]`), not a string. `current_week` flips Tuesday/Wednesday.
+
+**Open items for next session:** Week 6 byes hit CIN (McPherson K) and DET (Goff) — stream a K after
+Week 5 rankings post. Jaguars D/ST bye is Week 7. Still no Phase 3 code (see 09-24 entry).
+
+---
+
+## 2026-09-28 — Week 3 recap + Week 4 waiver review (no code changes — read-only session)
+
+Pulled live ESPN state (`league.box_scores`, `league.free_agents`, roster/standings) + real web
+research for Week 4 planning, per the guardrail set 2026-09-24. **Confirmed the 09-24 waiver recs
+were never executed** (Ridley still rostered, Steelers D/ST still rostered, Mitchell was not
+started over Pollard) — good outcome, since Mitchell ended up OUT for Week 3 anyway.
+
+**Week 3: won 139.5–86.4 vs Lambeau Leapers → 1-2.** Bijan Robinson (34.3) and Michael Wilson,
+started on the bench, outperforming Ridley (0.0) at the position he was started over.
+
+**Week 4 research, comparing multiple candidates (not picking the first name that sounds good —
+last session's lesson):** Calvin Ridley confirmed a real drop candidate (Tennessee's target share
+now split with rookie Carnell Tate + Wan'Dale Robinson; FantasyPros/CBS/Bleacher Nation all flag
+him as droppable). Adonai Mitchell (finger, inactive Wk3) has an optimistic Week 4 return outlook
+— worth stashing, not dropping. Checked three free-agent WR replacement candidates head-to-head
+instead of taking the first: **Brian Thomas Jr.** (talent >> usage — only 7-88-0 on 12 targets
+through 3 games in a crowded Jax WR room), Keenan Allen (WR76 PPG, 34yo, TD-dependent), KC
+Concepcion (Browns rookie, growing manufactured-touch role, murky Browns QB situation). No
+blowaway option — presented all three to the user rather than asserting one pick. Recommended
+Ridley → BTJ as the highest-upside swap if forced to choose one. No roster moves executed this
+session (read-only; ESPN writes are the user's to make).
+
+**Still true:** no Phase 3 (in-season) code in this repo — every check pulled live from
+`fetch_espn.get_league()` ad hoc, nothing persisted/reusable. Worth building if this keeps
+recurring weekly (see 09-24 entry).
+
+---
+
 ## 2026-09-24 — Live draft support, then in-season Q&A (no code changes — read-only session)
 
 **The draft happened 2026-09-07.** A prior session (same day) live-supported the user pick-by-pick
