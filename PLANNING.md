@@ -4,6 +4,116 @@ Running build log — update every session. Newest entry on top.
 
 ---
 
+## 2026-11-17 — Wk 10 postmortem + Wk 11 plan; LESSONS.md created (read-only on data, docs only)
+
+**Wk 10: W 101.3-91.9 -> 7-3, 3rd** (Lambeau 8-2, Grits 7-3). But the WR moves backfired: Hollins dropped for
+Bernard (Sat night), Bernard 1.0 on 3 targets, Hollins 7.3, Douglas benched 8.6; Goff started 20.4 while Prescott
+(bench) scored 34.4; Tyson 13.5 / Flournoy 16.1 / A. Williams 11.2 on the wire. Root causes: acted on ~10-spot
+ECR gaps, stale Wk 5-7 usage, overrode RotoBaller's ordered list, Saturday-night churn, weekly QB coin-flip
+(wrong 6 of 9 two-QB weeks, ~38 pts). **New file `LESSONS.md`** holds decision rules + a decision log;
+CLAUDE.md points to it; memory `feedback-evidence-before-moves` added. **Read LESSONS.md first next session.**
+**Wk 11 (current_week 11, vs Grits 7-3, ESPN proj ~105 vs ~116 as set):** byes ATL (Bijan, London) + CLE (Judkins);
+K slot was EMPTY (Bates on bench, 8.95); Bernard flex proj 2.49. Wire (3-game targets): Tyson NO 0/5/13, ECR WR18,
+coach says more snaps (best add, flex ~9 proj); Mitchell 9/7/8 steady, ECR WR31; Flournoy 4/3/7, ECR WR26;
+Hutchinson HOU 0/5/9 (Thu night game). Bowers ankle day-to-day (LV @ DEN 4:25 PM); TE backups Okonkwo 7.8,
+Schultz 7.1. Plan: claim Tyson (drop Steelers D/ST), start Bates, Prescott QB, Pollard/Gordon RB, Douglas/Odunze
+WR, Tyson flex; recheck Bowers Fri, TE add only if he's out. Goff is the next-expendable (rule 7, user's call).
+Moves are the user's to make.
+
+## 2026-11-10 (cont.) — Playoff-push deep dive: WR holes, trades, waivers (read-only)
+
+**Michael Wilson is out for the season** (neck fracture, per the Cardinals 11-09); he sits in an IR slot. The
+user moved him to IR, but Douglas/Mitchell are not added yet. 12 non-IR players, so 2 open roster spots. 7-team
+playoff means the 1 seed gets a Wk 15 bye: Wk 11 vs Grits (7-2) is also a seeding game.
+Built ad hoc (scratchpad, not committed): 2026 defense-vs-position from Wk 1-9 box scores (fantasy-rostered
+players only, top-3 WR/top-2 RB per game) + Wk 15-17 schedule map. WR playoff slates (2026 data): CHI and NYJ
+best, then MIA/HOU/NO/JAX; ARI, CAR, TEN, LAC, BAL worst. FantasyTradeTarget's SOS (built on **2025** allowed
+points) disagrees for MIA/NYJ/CLE, so don't treat either as gospel. Our RB playoff slates are elite: Pollard
+IND/LV/PIT, Gordon GB/LAC/BUF, so keep both. Judkins (CLE Wk 11 bye, BAL Wk 16) and Prescott (Goff has no bye
+left) are the trade chips.
+Waiver recs: Caleb Douglas (consensus #1 WR: RotoBaller, ClutchPoints, RotoWire 4% FAAB, Yahoo) + Adonai
+Mitchell (RotoBaller "needs to be rostered", 9 and 7 targets in Wks 8-9). Alternatives: Germie Bernard, Antonio
+Williams. Trade recs: Prescott -> Team Bigmamma (QB Rodgers only) for Justin Jefferson; Prescott -> Montana
+Thunder for Luther Burden (FantasyPros buy-low, CHI bye Wk 10; status QUESTIONABLE, unverified); Judkins ->
+Sal's (only 2 RBs) for Omar Cooper Jr. D/ST/K: hold; Saints D/ST (@TB, ARI, @ATL) is a Wk 14 stash idea. Boswell
+is a FA again. Wk 13: Bowers on bye, stream a TE. League trade deadline 12-04 (the NFL deadline is this week).
+**Update, same day:** user is now open to trading EITHER QB (supersedes the 10-31 "keep Goff"). Rec: shop Goff
+first, keep Prescott. Goff's last two weeks were 9.0 and 5.3 vs Prescott's 19.8 and 19.5; ESPN ROS proj is
+Prescott 16.95 vs Goff 15.73; Prescott's playoff QB slate is better (LAR/JAX/NYG, all indoors, vs @MIN/NYG/@CHI).
+The cost is Prescott's Wk 14 bye (vs Lambeau) = stream a QB that week. Bigger package idea: Goff + Judkins ->
+Team Bigmamma (needs QB and RB) for Jefferson + Shakir.
+
+## 2026-11-10 — Week 10 check (read-only session, no code changes)
+
+Live pull: **6-3, 3rd** (Wk 9 W 107.3-66.9; user had already added Jake Bates / dropped Boswell, BRJ on IR).
+Wk 10 opp Ol' Dirty Bastard (4-5), ESPN proj ~125 vs ~105 against us as set. Lineup holes: **Odunze on CHI bye
+(verified via ESPN schedule) and Wilson OUT** both in/near starting WR2 slot = ~0 pts. Only healthy WRs are
+London + FAs. Roster has an open spot (13/14 non-IR) and Wilson is IR-eligible. Best FA WR by ESPN proj:
+Adonai Mitchell NYJ 8.84 (RotoBaller 2026 note: breakout / stash value), Germie Bernard PIT 8.55, KC Concepcion
+CLE 8.49. Santos went to Lambeau; Bates is our K. Waiver priority 2. Moves are the user's to make.
+
+---
+
+## 2026-11-03 — Week 9 prep (read-only session, no code changes)
+
+Live pull: **5-3, 3rd** (Wk 8 W, PF 941.3). Grits and Lambeau lead at 6-2; 4th-6th all 5-3. Wk 9 opp Give Me
+The Ball (1-7, Josh Allen). Lineup as set had **three zeros**: Pollard (TEN bye), Steelers D/ST and Boswell
+(PIT bye). Fixes: Judkins (12.95) for Pollard, Jaguars D/ST (12.61) for Steelers, stream K. The 10-31 plan
+(Boswell -> McPherson, add Caleb Douglas) was never executed. Roster is full (14), so any add needs a drop.
+K: RotoBaller 2026 streaming piece has Cairo Santos (CHI) for Wk 9; he's FA, ESPN proj 9.44 (best K
+available). Search results were mostly 2025-season; only RotoBaller carried 2026 Wk 9 names. Goff (19.41)
+projects a hair above Prescott (19.10) - toss-up, Goff kept per user. BRJ questionable, not IR-eligible.
+Moves are the user's to make.
+
+---
+
+## 2026-10-29 — Week 8 kickoff review (read-only session, no code changes)
+
+Live ESPN pull: **4-3, 4th** (PF 803.8). Weeks 6-7: W 88.7 loss at Sweatin n Bettin, then W 131.2 over
+Sal's Walter Harolds. Week 8 opp Montana Thunder (3-4); ESPN proj ~125 vs ~102 in our favor. Week 8 byes:
+SF, NYG, NO, HOU (none of ours). Roster now has Ollie Gordon II (flex), Chris Boswell K, Steelers + Jaguars
+D/ST; Goff still rostered behind Prescott. Judkins/Odunze were on the bench; Wilson (ARI) and BRJ (ATL,
+hamstring, out Wk7) listed QUESTIONABLE — Wk8 status NOT verified (searches returned stale/other seasons).
+Expert-sourced waiver names (ClutchPoints; SportsLine paywalled) checked vs league: available = Antonio
+Williams (WSH, McLaurin out for season), Caleb Douglas (MIA), Seth McGowan (IND stash), Makai Lemon;
+Omar Cooper Jr., Coleman, Strange, Penix are rostered elsewhere. Moves are the user's to make.
+
+**10-30 follow-up (lineup / waivers / trades / playoffs, still read-only):** Lineup is ESPN-optimal
+(Prescott 19.5 proj > Goff 16.1). Playoffs = Wks 15-17 (7 of 12). Danger weeks: Wk 9 (PIT bye: D/ST + K;
+TEN bye: Pollard), Wk 11 (ATL + CLE byes: Bijan/London/BRJ/Judkins; vs Grits 5-2), Wk 13 Bowers bye,
+Wk 14 Prescott + Wilson byes (vs Lambeau 5-2). ATL core playoff sched: WSH, TB, NO. Idea: Goff is a
+surplus QB (RotoStreetJournal QB6, value 1239 vs Prescott 848); only QB-needy rival is Sweatin n Bettin
+(Brissett). Target WR (Coker 1640, DeVonta Smith 1093). Waivers: Caleb Douglas, Antonio Williams, stream
+K for Wk 9. Gaps: RB trade values (Pollard/Judkins/Gordon) not retrieved; Wilson Wk 8 status unverified.
+**10-31:** user wants Goff KEPT (don't suggest dropping him). Live recheck: BRJ now OUT, Wilson no longer
+flagged, Makai Lemon claimed by MT Good Medicine. Plan given: BRJ -> IR slot, add Caleb Douglas with no drop;
+Wed swap Boswell for McPherson (Wk 9 PIT bye).
+**11-02 playoff deep dive (read-only):** user chose to ride the roster for now. Assuming Wk 8 holds we are 5-3
+(3rd). Monte Carlo (20k sims, team scoring mean/sd shrunk to league mean, TOTAL_POINTS_SCORED tiebreak):
+~94% playoffs (~86% if we score 8/wk worse, ~90% if Wk 11 + Wk 14 each -20 for byes); 7th seed usually 7 wins;
+~11% for the 1 seed. Hard games: Wk 11 Grits (~23-44%), Wk 14 Lambeau (~33-54%). Trade deadline 12-04,
+Wk 14 ends 12-13, playoffs Wk 15-17 (12-20 / 12-27 / 01-03). Playoff reads: ATL @WSH/TB/NO, LV all
+indoors (NBC: Bowers buy), DAL indoors, ARI/Wilson worst playoff run (Beck QB), MIN offense = best playoff
+schedule (Jordan Mason on 1-7 Give Me The Ball, Kyler Murray FA), CHI offense also a target (keep Odunze).
+Gap: no RB/WR/D-ST defense-vs-position data for Wks 15-17 (Footballguys RB section paywalled).
+espn_api gotchas: `player.schedule` keys are strings; free-agent objects' schedule is empty, so build
+a team->schedule map from rostered players.
+
+---
+
+## 2026-10-14 — Week 5 recap + Week 6 full roster review (read-only session, no code changes)
+
+Week 5: lost 110.1-121.5 to The Jess Express -> 2-3 (7 of 12 make playoffs; 14-game reg season).
+Week 6 opp: Sweatin n Bettin (3-2); ESPN projections favor us ~124 to ~105. Byes: CIN, DET, MIA, MIN
+(Goff and Ollie Gordon on bye). Next byes: Wk7 JAX (our D/ST), Wk11 ATL+CLE (Bijan/London/BRJ/Judkins).
+Recs given (expert-first, then league availability check): add Chiefs D/ST (drop Steelers D/ST), add
+Germie Bernard (drop Goff), watch Judkins (boot, day-to-day; Sanders on IR so McLaughlin is the
+CLE handcuff, Kendre Miller is the insurance RB). Moves were NOT executed by Claude; ESPN writes are the user's.
+Gaps: Bowers 2026 status not verified (searches returned 2025 articles); web search returns stale-season
+articles often, so check the year on every source.
+
+---
+
 ## 2026-10-07 — Weeks 4–5 in-season Q&A (no code changes — read-only session)
 
 Ad hoc live ESPN pulls (`get_league()`, `recent_activity`, `free_agents`, `box_scores`) + web

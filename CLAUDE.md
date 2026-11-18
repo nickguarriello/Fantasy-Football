@@ -19,6 +19,8 @@ playbook (§7). This file is boundaries only.
 ## Working agreed
 
 - Small diffs. One phase/feature per session where possible.
+- In-season roster/waiver/trade advice: read [LESSONS.md](LESSONS.md) first and log each call + outcome
+  there (decision rules, source notes, decision log).
 - Update [PLANNING.md](PLANNING.md) at the end of every session — what shipped, what's next,
   anything you'd want a fresh session to know.
 - Snapshot `config.py` before changing it: `python config.py --snapshot`.
