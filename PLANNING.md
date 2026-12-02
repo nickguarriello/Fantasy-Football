@@ -4,6 +4,40 @@ Running build log — update every session. Newest entry on top.
 
 ---
 
+## 2026-12-01 — Wk 13 + trade-deadline plan (read-only on ESPN, docs only)
+
+**8-4, 3rd** (Wk 12 W 128.6-89.4). Remaining: Wk 13 Black Dog (7-5), Wk 14 Lambeau (8-4). Ad hoc 40k
+Monte Carlo (same method as 11-02, scratchpad only): playoffs >99.9% even losing both; 1 seed ~3% (~13%
+winning out), so **optimize for Wks 15-17**, not Wk 14. League settings: trade deadline timestamp =
+**Fri 12-04 08:00 UTC (3 AM ET, effectively Thu night)**, 24h review, 3 veto votes; waivers run Wed.
+Plan: claim Henry (backups Roush, Schultz), drop Jaguars D/ST (keep Steelers: better Wk 16-17 CAR/TEN);
+start Prescott, Bijan, Pollard, London, Odunze, Gordon flex, Henry, Steelers, Bates (ESPN ~113 vs ~105).
+Trades: Goff + Judkins -> Team Bigmamma for Jefferson (ceiling: Goff + Gordon); fallback Judkins +
+Douglas -> Sal's for Pickens (ceiling: Gordon + Douglas; Sal's RBs Taylor/Jeanty both on Wk 13 bye).
+If Goff goes, stream a QB for Prescott's Wk 14 bye (Darnold FA). Bowers expected back Wk 14,
+unconfirmed. Sources: RotoBaller 12-01 TE list (model-extracted summary), RSJ 12-01 trade charts
+(full-PPR; cross-position scale not stated). Moves are the user's to make.
+
+**12-02 check (read-only):** Henry added (FA, 12-02 07:27), Wilson dropped, Bowers in IR; Jaguars D/ST still
+bench. Lineup as set starts **Goff** (Prescott benched). ESPN proj ~114 vs Black Dog ~106. Chig Okonkwo
+(TE, RotoBaller #2, tgts 8/5/7) was dropped by Montana and is on waivers; recommend claiming him for Henry
+(waiver priority 4, Sal's is ahead at 3). No trade activity visible in the league feed yet.
+
+---
+
+## 2026-11-29 — Wk 12 in-progress check (read-only on ESPN, docs only)
+
+Live pull ~1:55 PM ET Sunday. **7-4, 3rd** (Wk 11 L 86.9-123.8 vs Grits; Grits and Lambeau 8-3).
+Wk 12 vs MT Good Medicine, in progress: 96.2 vs 60.5, ESPN proj ~132 vs ~83. **Bowers QUESTIONABLE**
+(ankle, no Friday practice; Rapoport "unlikely", from a search summary, not page text), LV @ CLE 8:20 PM.
+Michael Mayer is a FA (proj 5.76), same game. Roster is full (14 non-IR, both IR slots used), so an add
+needs a drop; whether ESPN allows dropping an already-locked player is unverified. LV bye Wk 13 = a
+non-LV TE is needed next week regardless. Trade deadline **12-04** (Goff/Judkins chips). Steelers D/ST
+scored 29.0 on the bench (Jaguars started). Moves are the user's to make.
+Local `main` is 3 docs commits ahead of and ~50 data commits behind origin; pull before pushing.
+
+---
+
 ## 2026-11-17 — Wk 10 postmortem + Wk 11 plan; LESSONS.md created (read-only on data, docs only)
 
 **Wk 10: W 101.3-91.9 -> 7-3, 3rd** (Lambeau 8-2, Grits 7-3). But the WR moves backfired: Hollins dropped for

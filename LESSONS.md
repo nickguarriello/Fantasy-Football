@@ -44,3 +44,11 @@ start/sit call is made, and fill in the outcome the following week.** Newest rul
 | 2026-11-14 | Skipped Tyson, ranked Flournoy low | Own override of RotoBaller order | Tyson 13.5 (13 tgts), Flournoy 16.1, A. Williams 11.2 | Rule 4 |
 | 2026-11-14 | Started Goff over Prescott | ESPN proj 17.3 vs 16.6 | Goff 20.4, Prescott 34.4 | Rule 7 |
 | 2026-11-14 | Steelers D/ST benched | ESPN proj | -0.7 | Correct |
+| 2026-11-17 | Claimed Tyson, started him at flex (Wk 11) | 3-game targets 0/5/13, ECR WR18, coach quote | 1.5 (proj 9.09) | One more data point only (rule 9) |
+| 2026-11-17 | Prescott over Goff (Wk 11) | One-QB rule 7 | Prescott 35.9, Goff 20.4 | Correct |
+| 2026-11-17 | Bowers in TE slot while questionable (Wk 11), plan was recheck Fri | ESPN status | 0.0, no backup rostered | Questionable TE in a late game: line up a same-window backup before lock |
+| 2026-11-29 | Rec: if Bowers inactive (SNF), start Mayer (pending, user's call) | Rapoport "unlikely" via search summary; ESPN proj 5.76 | Not done: Bowers 0.0. Won 128.6-89.4 anyway; Jaguars D/ST 5.8, Steelers 29.0 on bench | TE slot was zero two weeks running |
+| 2026-12-01 | Rec: add Henry (TE), drop Jaguars D/ST; backups Roush, Schultz | RotoBaller 12-01 TE list (#4 Roush, #5 Henry = tie, volume picks Henry: tgts 3/3/5); ESPN proj 5.75 | _fill in_ | |
+| 2026-12-02 | Rec: claim Okonkwo (drop Henry); Prescott over Goff again | Okonkwo was rostered when I picked Henry; now FA. Tgts 8/5/7 vs Henry 3/bye/5, RotoBaller #2 vs #5, proj 7.5 vs 5.8 | _fill in_ (Henry was added 12-02 as recommended) | Recheck list-order picks once rostered players are dropped |
+| 2026-12-01 | Rec: start Prescott over Goff (Wk 13) | Rule 7; ESPN proj favors Goff 18.7 vs 17.3 | _fill in_ | |
+| 2026-12-01 | Rec: offer Goff + Judkins for Jefferson; else Judkins + Douglas for Pickens | RSJ 12-01 values (full-PPR), 3-game targets 13/9/13 and 18/10/9 | _fill in_ | |
