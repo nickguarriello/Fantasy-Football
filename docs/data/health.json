@@ -10,12 +10,12 @@
     {
       "check": "draft_board_populated",
       "status": "ok",
-      "detail": "963 players on board"
+      "detail": "964 players on board"
     },
     {
       "check": "stats_fresh",
       "status": "ok",
-      "detail": "last updated_at=2026-12-08 01:39:03"
+      "detail": "last updated_at=2026-12-08 22:56:45"
     }
   ]
 }
