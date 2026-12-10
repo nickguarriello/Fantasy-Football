@@ -12,11 +12,11 @@
   {
     "check": "crosswalk_coverage",
     "status": "warn",
-    "detail": "156/175 rostered players crosswalked (89%)"
+    "detail": "159/178 rostered players crosswalked (89%)"
   },
   {
     "check": "projections_present",
     "status": "pass",
-    "detail": "13865 ESPN projection rows"
+    "detail": "13804 ESPN projection rows"
   }
 ]
